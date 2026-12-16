@@ -21,13 +21,13 @@
     "wordpress",
     "nodejs"
   ],
-  "homepage": "https://github.com/getsixpanel/sixpanel-skill#readme",
+  "homepage": "https://github.com/allswebtech/sixpanel-skill#readme",
   "bugs": {
-    "url": "https://github.com/getsixpanel/sixpanel-skill/issues"
+    "url": "https://github.com/allswebtech/sixpanel-skill/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/getsixpanel/sixpanel-skill.git"
+    "url": "git+https://github.com/allswebtech/sixpanel-skill.git"
   },
   "license": "MIT",
   "author": "AllsWeb",

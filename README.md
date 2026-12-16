@@ -3,7 +3,7 @@
 **sixpanel-skill is the official agent skill for SixPanel, the self-hosted server and hosting control panel by AllsWeb.** It teaches an AI coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) to install SixPanel on a Linux server, deploy websites and apps on it, and run and fix that server for you, with your yes before every risky step.
 
 ```sh
-npx skills add getsixpanel/sixpanel-skill
+npx skills add allswebtech/sixpanel-skill
 ```
 
 or, without the skills CLI: `npx sixpanel-skill --agent claude --global`
@@ -77,7 +77,7 @@ No. The skill can install SixPanel on a fresh Ubuntu 26.04, Ubuntu 24.04 or Debi
 
 ### How do I install the SixPanel skill in Claude Code?
 
-`npx skills add getsixpanel/sixpanel-skill`, or `npx sixpanel-skill --agent claude --global`, then open a new Claude Code session.
+`npx skills add allswebtech/sixpanel-skill`, or `npx sixpanel-skill --agent claude --global`, then open a new Claude Code session.
 
 ### Does the agent get root on my server?
 
@@ -97,7 +97,7 @@ The skill is MIT licensed. SixPanel itself is proprietary software by AllsWeb wi
 
 ### Where do I report a problem?
 
-The skill: https://github.com/getsixpanel/sixpanel-skill/issues (security issues: see SECURITY.md). SixPanel itself: https://www.allsweb.com/support
+The skill: https://github.com/allswebtech/sixpanel-skill/issues (security issues: see SECURITY.md). SixPanel itself: https://www.allsweb.com/support
 
 ## Licence
 

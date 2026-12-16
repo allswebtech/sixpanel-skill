@@ -26,7 +26,7 @@ env:
 jobs:
   check:
     name: tag, changelog and tests
-    if: github.repository == 'getsixpanel/sixpanel-skill'
+    if: github.repository == 'allswebtech/sixpanel-skill'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

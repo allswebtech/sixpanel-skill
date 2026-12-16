@@ -18,5 +18,5 @@ destination folder it prints first (`--dry-run` shows it without writing).
 
 A defect in the skill that could make an agent do something unsafe on a server, or in the installer: open a
 private report through GitHub's **Security → Report a vulnerability** on
-https://github.com/getsixpanel/sixpanel-skill. A problem in SixPanel itself: https://www.allsweb.com/support.
+https://github.com/allswebtech/sixpanel-skill. A problem in SixPanel itself: https://www.allsweb.com/support.
 Please do not open a public issue for either.
