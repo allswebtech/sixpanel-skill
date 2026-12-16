@@ -1,0 +1,25 @@
+# sixpanel-skill
+
+> The official agent skill for SixPanel, the self-hosted server and hosting control panel by AllsWeb. It teaches AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) to install SixPanel on an Ubuntu or Debian server, deploy websites and apps on it, and operate and troubleshoot it, asking the owner before every destructive or outward-facing step. Version 1.5.8 matches SixPanel 1.5.8.
+
+Install: `npx skills add getsixpanel/sixpanel-skill` or `npx sixpanel-skill --agent <claude|codex|cursor|gemini|opencode> --project|--global`. MIT licence for the skill; SixPanel itself is proprietary software by AllsWeb.
+
+## The skill
+
+- [SKILL.md](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/SKILL.md): where to start, how the agent reaches the server, the decision map, the safety rules and the verify-each-step loop
+- [CLI reference](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/references/cli-reference.md): every `sixpanel` command and flag
+- [Install](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/references/install.md): installing SixPanel on a fresh server
+- [Deploy from git or a zip](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/references/deploy-git-and-zip.md)
+- [sixpanel.json](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/references/sixpanel-json.md): the project descriptor
+- [Troubleshooting](https://github.com/getsixpanel/sixpanel-skill/blob/main/skills/sixpanel/references/troubleshooting.md)
+
+## Package
+
+- [README](https://github.com/getsixpanel/sixpanel-skill/blob/main/README.md): supported agents, what it can do, safety, FAQ
+- [npm package](https://www.npmjs.com/package/sixpanel-skill)
+- [Security](https://github.com/getsixpanel/sixpanel-skill/blob/main/SECURITY.md)
+
+## Optional
+
+- [SixPanel home page](https://www.allsweb.com/sixpanel)
+- [CHANGELOG](https://github.com/getsixpanel/sixpanel-skill/blob/main/CHANGELOG.md)

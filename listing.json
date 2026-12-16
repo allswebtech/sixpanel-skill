@@ -1,0 +1,26 @@
+{
+  "repository": "getsixpanel/sixpanel-skill",
+  "description": "Agent skill for SixPanel, the self-hosted server and hosting control panel: lets Claude Code, Codex, Cursor, Gemini CLI and OpenCode install SixPanel, deploy websites and apps, and run, secure and fix a Linux server.",
+  "homepage": "https://www.allsweb.com/sixpanel",
+  "topics": [
+    "sixpanel",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "hosting-control-panel",
+    "server-management",
+    "self-hosted",
+    "vps",
+    "deployment",
+    "devops",
+    "ai-agents"
+  ],
+  "npm": {
+    "name": "sixpanel-skill",
+    "version": "1.5.8"
+  },
+  "skills_sh": "npx skills add getsixpanel/sixpanel-skill"
+}
