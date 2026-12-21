@@ -20,7 +20,7 @@
   ],
   "npm": {
     "name": "sixpanel-skill",
-    "version": "1.5.8"
+    "version": "1.6.0"
   },
   "skills_sh": "npx skills add allswebtech/sixpanel-skill"
 }

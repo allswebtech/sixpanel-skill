@@ -8,7 +8,7 @@ npx skills add allswebtech/sixpanel-skill
 
 or, without the skills CLI: `npx sixpanel-skill --agent claude --global`
 
-Version 1.5.8 of the skill matches SixPanel 1.5.8: every `sixpanel` command it teaches is checked against that release's command line before it is published.
+Version 1.6.0 of the skill matches SixPanel 1.6.0: every `sixpanel` command it teaches is checked against that release's command line before it is published.
 
 ## What SixPanel is
 
@@ -43,13 +43,13 @@ SixPanel is a control panel you install on your own Ubuntu or Debian server with
 
 `--dry-run` prints what would be copied and writes nothing. An existing copy is replaced only with `--force`. Restart the agent (or open a new session) after installing.
 
-SixPanel's AI Coding on the server works inside one project's account and carries its own built-in project skills, not this one. Install this skill wherever your agent runs: on your own computer, or on the server itself if you run an agent there as the owner.
+Install this skill wherever your agent runs: on your own computer, or on the server itself if you run an agent there as the owner.
 
 ## How the agent reaches your server
 
 - **From your computer over SSH**: the agent runs `sudo sixpanel …` on the server. This is the strongest access and works even when the panel is down.
 - **MCP or the API**: a connection or a key you create in the panel, with the permissions you choose.
-- **Inside the server**: SixPanel's AI Coding works in one project's own account, with that project's short `sixpanel` command and no root.
+- **Inside the server**: an agent works in one project's own account, with that project's short `sixpanel` command and no root.
 - **No access**: the agent guides you click by click through the panel.
 
 ## Safety
