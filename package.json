@@ -1,6 +1,6 @@
 {
   "name": "sixpanel-skill",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "Agent skill for SixPanel, the self-hosted server and hosting control panel: lets Claude Code, Codex, Cursor, Gemini CLI and OpenCode install SixPanel, deploy websites and apps, and run, secure and fix a Linux server.",
   "keywords": [
     "sixpanel",

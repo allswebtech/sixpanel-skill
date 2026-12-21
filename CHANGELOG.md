@@ -2,6 +2,11 @@
 
 Each version of sixpanel-skill matches the SixPanel release of the same number.
 
+## 1.6.1
+
+- Compact connections run the other tools through `run_read`, `run_change` and `run_danger` since SixPanel 1.6.1; `find_tools` names which one runs each tool. The skill now says that the compact list is the default (it named every tool before).
+- Connecting Hoprig starts with **Make a link code** on the project's AI agent page; **Connect Hoprig** and its pasted block stay below it. A connection linked by code may ask for a promote to production, which waits each time for the owner's approval in the panel.
+
 ## 1.6.0
 
 - MCP needs no SixPanel Pro since SixPanel 1.6.0: MCP connections, the yes to what an agent asked, `sixpanel mcp` and a project account's `sixpanel` command work on every panel. The skill says where a server on 1.5.8 still needs Pro, and that a tool reaching a Pro feature (Create with AI, an automation) answers so.
