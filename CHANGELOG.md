@@ -2,6 +2,11 @@
 
 Each version of sixpanel-skill matches the SixPanel release of the same number.
 
+## 1.7.0
+
+- AI agent connections: the four permission levels carry the panel's names everywhere (**Look only**, **Changes that can be undone**, **Change, with your OK**, **Full access**); the references no longer say "everything Tia can".
+- 6amMart shops in accounts: a reseller or a user whose package has **May hold 6amMart projects** makes its own shop from **Projects**, within the new **6amMart projects** number; the account's **Projects** tab lists shops beside websites with one hand-over list; an account points its shop's name at the server itself, and HTTPS follows once it points there; an account deletes only a shop it made. Suspending an account stops its shops too (the skill said they kept running).
+
 ## 1.6.1
 
 - Compact connections run the other tools through `run_read`, `run_change` and `run_danger` since SixPanel 1.6.1; `find_tools` names which one runs each tool. The skill now says that the compact list is the default (it named every tool before).

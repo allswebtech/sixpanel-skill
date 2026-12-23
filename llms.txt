@@ -1,6 +1,6 @@
 # sixpanel-skill
 
-> The official agent skill for SixPanel, the self-hosted server and hosting control panel by AllsWeb. It teaches AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) to install SixPanel on an Ubuntu or Debian server, deploy websites and apps on it, and operate and troubleshoot it, asking the owner before every destructive or outward-facing step. Version 1.6.1 matches SixPanel 1.6.1.
+> The official agent skill for SixPanel, the self-hosted server and hosting control panel by AllsWeb. It teaches AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) to install SixPanel on an Ubuntu or Debian server, deploy websites and apps on it, and operate and troubleshoot it, asking the owner before every destructive or outward-facing step. Version 1.7.0 matches SixPanel 1.7.0.
 
 Install: `npx skills add allswebtech/sixpanel-skill` or `npx sixpanel-skill --agent <claude|codex|cursor|gemini|opencode> --project|--global`. MIT licence for the skill; SixPanel itself is proprietary software by AllsWeb.
 
