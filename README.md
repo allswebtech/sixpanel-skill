@@ -8,7 +8,7 @@ npx skills add allswebtech/sixpanel-skill
 
 or, without the skills CLI: `npx sixpanel-skill --agent claude --global`
 
-Version 1.7.0 of the skill matches SixPanel 1.7.0: every `sixpanel` command it teaches is checked against that release's command line before it is published.
+Version 1.7.1 of the skill matches SixPanel 1.7.1: every `sixpanel` command it teaches is checked against that release's command line before it is published.
 
 ## What SixPanel is
 

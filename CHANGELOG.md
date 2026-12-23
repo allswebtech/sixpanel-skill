@@ -2,6 +2,10 @@
 
 Each version of sixpanel-skill matches the SixPanel release of the same number.
 
+## 1.7.1
+
+- What the skill teaches is unchanged in 1.7.1; this version matches the SixPanel release of the same number. The repository's own workflows run actions/setup-node v7.2.0, pinned by its commit.
+
 ## 1.7.0
 
 - AI agent connections: the four permission levels carry the panel's names everywhere (**Look only**, **Changes that can be undone**, **Change, with your OK**, **Full access**); the references no longer say "everything Tia can".
